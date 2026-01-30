@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniflexa - Dotación de uniformes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <img src="https://www.figma.com/api/mcp/asset/27d46396-0319-4c9e-97e4-48ab1d0c60d8" alt="UNIFLEXA">
+            </div>
+            <nav class="nav">
+                <button class="nav-btn active" data-page="inicio">INICIO</button>
+                <button class="nav-btn" data-page="cotiza">COTIZA</button>
+                <button class="nav-btn" data-page="nosotros">NOSOTROS</button>
+                <button class="nav-btn" data-page="contacto">CONTACTO</button>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">CONECTAMOS VISIÓN CON RESULTADOS</h1>
+                <p class="hero-subtitle">Somos el puente que hay entre las empresas y su dotación de uniformes.</p>
+            </div>
+            <div class="hero-images">
+                <div class="product-card" data-color="blue">
+                    <img src="https://www.figma.com/api/mcp/asset/43f7c652-c976-482d-8f29-53d6516e891b" alt="Suéter Azul">
+                </div>
+                <div class="product-card" data-color="purple">
+                    <img src="https://www.figma.com/api/mcp/asset/43f7c652-c976-482d-8f29-53d6516e891b" alt="Suéter Morado">
+                </div>
+                <div class="product-card" data-color="magenta">
+                    <img src="https://www.figma.com/api/mcp/asset/43f7c652-c976-482d-8f29-53d6516e891b" alt="Suéter Magenta">
+                </div>
+                <div class="product-card" data-color="teal">
+                    <img src="https://www.figma.com/api/mcp/asset/43f7c652-c976-482d-8f29-53d6516e891b" alt="Suéter Verde Azulado">
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values">
+            <div class="value-item">
+                <img src="https://www.figma.com/api/mcp/asset/1e07c04d-efaf-4814-adac-8be271716fa7" alt="Rápido" class="value-icon">
+                <h3>RÁPIDO</h3>
+            </div>
+            <div class="value-item">
+                <img src="https://www.figma.com/api/mcp/asset/eacc6dd5-6a0b-4106-8199-b7d87662e087" alt="Innovador" class="value-icon">
+                <h3>INNOVADOR</h3>
+            </div>
+            <div class="value-item">
+                <img src="https://www.figma.com/api/mcp/asset/c581427c-8502-41f5-a397-31b68b87cd96" alt="Honesto" class="value-icon">
+                <h3>HONESTO</h3>
+            </div>
+        </section>
+
+        <!-- Configurator Section -->
+        <section class="configurator">
+            <h2 class="configurator-title">¿CÓMO SE VA A VER MI DOTACIÓN?</h2>
+            <p class="configurator-subtitle">Personaliza tu dotación y te damos el precio y el tiempo de entrega.<br><strong>Sin complicaciones.</strong></p>
+            
+            <div class="configurator-container">
+                <!-- Product Preview -->
+                <div class="product-preview">
+                    <div class="preview-container" id="previewContainer">
+                        <img id="productImage" src="https://www.figma.com/api/mcp/asset/43f7c652-c976-482d-8f29-53d6516e891b" alt="Vista previa del producto">
+                        <div class="color-overlay" id="colorOverlay"></div>
+                        <div class="logo-overlay" id="logoOverlay"></div>
+                    </div>
+                </div>
+
+                <!-- Configuration Form -->
+                <div class="config-form">
+                    <!-- Paso 1: Tipo de prenda -->
+                    <div class="config-step">
+                        <div class="step-header">PASO 1: TIPO DE PRENDA</div>
+                        <div class="custom-select" id="garmentSelect">
+                            <div class="select-selected">Camisetas</div>
+                            <div class="select-items">
+                                <div data-value="camisetas">Camisetas</div>
+                                <div data-value="pantalones">Pantalones</div>
+                                <div data-value="chaquetas">Chaquetas</div>
+                                <div data-value="gorras">Gorras</div>
+                                <div data-value="busos">Busos</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Paso 2: Color -->
+                    <div class="config-step">
+                        <div class="step-header">PASO 2: COLOR</div>
+                        <div class="color-selector">
+                            <button class="color-btn active" data-color="white" style="background-color: #ffffff; border: 2px solid #0c324a;"></button>
+                            <button class="color-btn" data-color="blue" style="background-color: #2736db;"></button>
+                            <button class="color-btn" data-color="red" style="background-color: #db272a;"></button>
+                            <button class="color-btn" data-color="yellow" style="background-color: #db9f27;"></button>
+                            <button class="color-btn" data-color="black" style="background-color: #000000;"></button>
+                        </div>
+                    </div>
+
+                    <!-- Paso 3: Cantidad -->
+                    <div class="config-step">
+                        <div class="step-header">PASO 3: CANTIDAD</div>
+                        <div class="custom-select" id="quantitySelect">
+                            <div class="select-selected">50</div>
+                            <div class="select-items">
+                                <div data-value="50">50</div>
+                                <div data-value="100">100</div>
+                                <div data-value="150">150</div>
+                                <div data-value="200">200</div>
+                                <div data-value="250">250</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Paso 4: Carga tu logo -->
+                    <div class="config-step">
+                        <div class="step-header">PASO 4: CARGA TU LOGO</div>
+                        <div class="file-upload">
+                            <button class="file-upload-btn">INSERTE</button>
+                            <input type="file" id="logoUpload" accept="image/*" style="display: none;">
+                        </div>
+                    </div>
+
+                    <button class="submit-btn">COTIZA</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-logo">
+                <img src="https://www.figma.com/api/mcp/asset/27d46396-0319-4c9e-97e4-48ab1d0c60d8" alt="UNIFLEXA">
+            </div>
+            <div class="footer-contact">
+                <div class="contact-item">
+                    <img src="https://www.figma.com/api/mcp/asset/8386c774-0a99-4924-b00e-78cd13b1ec5f" alt="Email">
+                </div>
+                <div class="contact-item">
+                    <img src="https://www.figma.com/api/mcp/asset/5347f989-6dc8-4c0c-a608-2c5eb28ab04e" alt="Teléfono">
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
